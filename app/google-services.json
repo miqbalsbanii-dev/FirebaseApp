@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "234647836745",
+    "firebase_url": "https://androidfirebaseapp-cd9c6-default-rtdb.firebaseio.com",
+    "project_id": "androidfirebaseapp-cd9c6",
+    "storage_bucket": "androidfirebaseapp-cd9c6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:234647836745:android:bda74949a2a90bf7b0c798",
+        "android_client_info": {
+          "package_name": "id.ac.polbeng.depandienda.firebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZCjezkuw3gAKoE4L7LkQI9fdSOXIwJKY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
